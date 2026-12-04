@@ -75,7 +75,7 @@ Run the tests with:
 python -m unittest discover -s tests -v
 ```
 
-The current test suite contains five tests covering text translation, Morse translation, word spacing and empty input.
+The current test suite contains seven tests covering text translation, Morse translation, word spacing and empty input.
 
 ## Data Sources
 
