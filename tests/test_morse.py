@@ -32,6 +32,12 @@ class TestMorseTranslator(unittest.TestCase):
         self.assertEqual(text_to_morse(""), "")
         self.assertEqual(morse_to_text(""), "")
 
+    def test_unsupported_character(self):
+        with self.assertRaises(ValueError):
+            text_to_morse("HELLO!")
 
+    def test_unknown_morse_code(self):
+        with self.assertRaises(ValueError):
+            morse_to_text("........")
 if __name__ == "__main__":
     unittest.main()
