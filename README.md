@@ -75,7 +75,7 @@ Run the tests with:
 python -m unittest discover -s tests -v
 ```
 
-The current test suite contains seven tests covering text translation, Morse translation, word spacing and empty input.
+The current test suite contains seven tests covering text translation, Morse translation, word spacing, empty input, unsupported characters and invalid Morse code.
 
 ## Data Sources
 
@@ -100,7 +100,7 @@ morse-code-translator-trainer/
 
 ## Individual Contribution
 
-This is an individual project. İrem Ebrar Kayğan is responsible for the design, implementation, testing, documentation and presentation.
+This is an individual project. İrem Ebrar Kayğan completed the project design, Python implementation, testing, debugging, documentation and final preparation. ChatGPT was used as a support tool for programming guidance, code explanations and debugging.
 
 ## External Code, Libraries and AI Tools
 
