@@ -91,7 +91,6 @@ morse-code-translator-trainer/
 ├── trainer.py
 ├── file_handler.py
 ├── sample.txt
-├── requirements.txt
 ├── README.md
 │
 └── tests/
